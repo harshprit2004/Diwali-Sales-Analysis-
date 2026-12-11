@@ -56,10 +56,6 @@ business decisions and festive marketing strategies.
     <td>notebook</td>
     <td> Diwali_Sales_Analysis.ipynb Jupyter Notebook with data cleaning, EDA, and visualizations</td>
   </tr>
-  <tr>
-    <td>Analysis.png</td>
-    <td>Snapshot of key visualizations generated during analysis</td>
-  </tr>
 </table>
 
 <hr>
