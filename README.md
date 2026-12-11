@@ -1,4 +1,3 @@
-# Diwali-Sales-Analysis-
 <h1>🎇 Diwali Sale Analysis</h1>
 
 <p>
